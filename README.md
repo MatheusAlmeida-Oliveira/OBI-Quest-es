@@ -1,6 +1,6 @@
 # OBI 2026 - Preparação para a Segunda Fase
 
-Este repositório reúne minhas resoluções das questões da **Olimpíada Brasileira de Informática (OBI) 2026**.
+Este repositório reúne minhas resoluções das questões da **Olimpíada Brasileira de Informática (OBI) 2026 - Programação Nível Sênior**.
 
 O objetivo é documentar meu processo de estudo, armazenar as soluções desenvolvidas em **C++** e disponibilizar os enunciados das questões organizadas junto aos respectivos códigos.
 
