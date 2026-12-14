@@ -1,27 +1,27 @@
-# 🏅 OBI 2026 - Preparação para a Segunda Fase
+# OBI 2026 - Preparação para a Segunda Fase
 
-Este repositório reúne minha resolução das questões da **Olimpíada Brasileira de Informática (OBI) 2026**, utilizadas durante minha preparação para a competição.
+Este repositório reúne minhas resoluções das questões da **Olimpíada Brasileira de Informática (OBI) 2026**.
 
-O objetivo é documentar meu processo de estudo, armazenar as soluções desenvolvidas em **C++** e disponibilizar os enunciados das questões (quando permitido) organizados junto aos respectivos códigos.
+O objetivo é documentar meu processo de estudo, armazenar as soluções desenvolvidas em **C++** e disponibilizar os enunciados das questões organizadas junto aos respectivos códigos.
 
-Graças à preparação registrada neste repositório, consegui a classificação para a **segunda fase da OBI 2026**. 🚀
+Graças aos códigos registrados neste repositório, consegui a classificação para a **segunda fase da OBI 2026**.
 
 ---
 
-# 📂 Estrutura do repositório
+#  Estrutura do repositório
 
 Cada pasta corresponde a uma questão, com o código que utilizei para resolve-la e um README.md com um resumo da questão.
 
 Exemplo:
 
 ```
-📦 OBI-2026
-│   ├── 📁 Questão Elevador
+ OBI-2026
+│   ├── Questão Elevador
 │   │   ├── elevador.pdf
 │   │   └── elevador.cpp
 │   │   └── README.md
 |   |
-│   ├── 📁 Questão Encontro de Amigas
+│   ├── Questão Encontro de Amigas
 │   │   ├── encontro.pdf
 │   │   └── encontro.cpp
 |   |   └── README.md
@@ -33,13 +33,13 @@ Exemplo:
 
 Cada questão possui:
 
-- 📄 Enunciado em PDF
-- 💻 Solução em C++
-- 📄 Resumo da questão em md
+-  Enunciado em PDF
+-  Solução em C++
+-  Resumo da questão em md
 
 ---
 
-# 🎯 Objetivo
+# Objetivo
 
 Este repositório foi criado para:
 
@@ -72,16 +72,7 @@ Principais conceitos utilizados:
 
 ---
 
-# 🏆 Resultado
-
-✅ Classificado para a **Segunda Fase da OBI 2026**.
-
-Este repositório representa parte da minha preparação para alcançar esse resultado.
-
----
-
-
-# 📄 Licença
+# Licença
 
 Este projeto possui finalidade exclusivamente educacional.
 
